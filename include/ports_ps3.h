@@ -38,10 +38,6 @@
 #define PORT_NPDRM_FSOPEN_JUMP 0x008C8C6C             // statement that runs after sceNpDrmIsAvailable returns CELL_OK (starts "li r0, 2")
 #define PORT_NPDRM_FSOPEN_RETURN 0x008C8C80           // branch to a "extsw r4, r9" after the npdrm cellFsOpen completes
 #define PORT_NPDRM_SETERRORCODE_JUMP 0x008C8C5C       // "extsw r4, r3" after the call to cellFsOpen for unencrypted midi files
-#define PORT_MEMALLOC_FAIL_CALL 0x0093FAC8            // bl FUN_0093f34c in MemHeap::Alloc
-#define PORT_MEMALLOC_FAIL_BRANCH 0x0093FADC          // b LAB_0093f7cc after String::~String
-#define PORT_DATAARRAY_EXECUTE_EVAL0 0x008EC374       // bl DataNode::Evaluate in DataArray::Execute
-#define PORT_DATAARRAY_EXECUTE_NOTFOUND 0x008EC488    // LAB_008ec488 (not function or object fallback) in DataArray::Execute
 #define PORT_BASSBOOST_LEVELS 0x0033dd80              // li in ProfileMgr::PushAllOptions that sets the Bass Boost On value
 #define PORT_SONGMGR_SYNCSONGS 0x00284068             // call to TheRockCentral.SyncAvailableSongs in BandSongMgr::ContentDone
 #define PORT_PREPSHADOW_BYPASS_FLAG 0x007afcc0        // beq that cancels shadows if TheRnd defined that you are in a Venue (0x103)
