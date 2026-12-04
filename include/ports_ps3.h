@@ -137,7 +137,7 @@
 #define PORT_RNDTEXSETBITMAP 0x007b25c0              // RndTex::SetBitmap
 #define PORT_RNDTEXSETBITMAP2 0x007b1b14             // RndTex::SetBitmap2
 #define PORT_RNDTEXSETBITMAP3 0x007b2390             // RndTex::SetBitmap3
-#define PORT_FILEPATHCONSTRUCTOR 0x00953f5c          // FilePath::__ct
+#define PORT_FILEPATHCONSTRUCTOR 0x00953f5c          // FilePath::__ct??
 #define PORT_FILEPATH_SET 0x00934fb4                 // FilePath::Set
 #define PORT_MUSICLIBRARY_CT 0x002dec1c              // MusicLibrary::__ct
 #define PORT_MUSICLIBRARYMAT 0x002dab0c              // MusicLibrary::Mat
